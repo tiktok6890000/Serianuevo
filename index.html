@@ -450,52 +450,102 @@
     const SIN_REG_STORAGE_KEY = 'cobranza_azteca_sin_registrar_hist';
     const BASE_CLIENTES = [{"id": 1, "nombre": "GERMAN RENE RECARTE CASTRO", "telefono": "93391100", "semanas": 2, "monto": 478.0, "saldo_financiado": 15535.0}, {"id": 2, "nombre": "OLGA GRICELDA MEMBREÑO GOMEZ", "telefono": "94946724", "semanas": 2, "monto": 768.0, "saldo_financiado": 42033.0}, {"id": 3, "nombre": "ERICKSON ALBERTO HERRERA GUZMAN", "telefono": "99057650", "semanas": 2, "monto": 976.0, "saldo_financiado": 24054.0}, {"id": 4, "nombre": "JOSE BENIGNO GONZALES CASTELLANOS", "telefono": "93258572", "semanas": 2, "monto": 885.0, "saldo_financiado": 48900.0}, {"id": 5, "nombre": "MARCO ANTONIO MOLINA TREJO", "telefono": "94035289", "semanas": 2, "monto": 678.0, "saldo_financiado": 8475.0}, {"id": 6, "nombre": "HELDER ARIEL DEL CID MILLA", "telefono": "92981830", "semanas": 2, "monto": 1020.0, "saldo_financiado": 60095.0}, {"id": 7, "nombre": "LARISSA NICOLLE MATA SALAZAR", "telefono": "96723069", "semanas": 2, "monto": 3350.0, "saldo_financiado": 157457.0}, {"id": 8, "nombre": "MAIRA LICETH CASTELLANOS GARCIA", "telefono": "99332376", "semanas": 2, "monto": 1386.0, "saldo_financiado": 72989.0}, {"id": 9, "nombre": "IRVIN JOCSAN PADILLA CLAROS", "telefono": "87917407", "semanas": 2, "monto": 1800.0, "saldo_financiado": 91421.0}, {"id": 10, "nombre": "JAVIER ORLANDO GARCIA MORALES", "telefono": "98984077", "semanas": 2, "monto": 910.0, "saldo_financiado": 41405.0}, {"id": 11, "nombre": "CLAUDIA PASTORA DELCID", "telefono": "94803898", "semanas": 2, "monto": 714.0, "saldo_financiado": 5355.0}, {"id": 12, "nombre": "KARLA PATRICIA ENAMORADO VENTURA", "telefono": "96362172", "semanas": 2, "monto": 1212.0, "saldo_financiado": 40800.0}, {"id": 13, "nombre": "CARMEN IDANIA SUAZO PEREZ", "telefono": "94541317", "semanas": 2, "monto": 874.0, "saldo_financiado": 16456.0}, {"id": 14, "nombre": "MAYNOR EDUARDO REYES FLORES", "telefono": "88255783", "semanas": 2, "monto": 1939.0, "saldo_financiado": 30066.0}, {"id": 15, "nombre": "REYNA MERARY OSEGUERA ZELAYA", "telefono": "97169882", "semanas": 2, "monto": 356.0, "saldo_financiado": 3604.0}, {"id": 16, "nombre": "ROLANDO ENRIQUE PINEDA CERNA", "telefono": "97469974", "semanas": 2, "monto": 1010.0, "saldo_financiado": 23735.0}, {"id": 17, "nombre": "ALAN JOSUE CERRATO FLORES", "telefono": "33253170", "semanas": 2, "monto": 318.0, "saldo_financiado": 3975.0}, {"id": 18, "nombre": "REYNA MARINA CABALLERO REDONDO", "telefono": "97151155", "semanas": 2, "monto": 670.0, "saldo_financiado": 14950.0}, {"id": 19, "nombre": "WILLIAMS DUBAN RODRIGUEZ ORDOÑEZ", "telefono": "98340864", "semanas": 2, "monto": 692.0, "saldo_financiado": 17023.0}, {"id": 20, "nombre": "NELYN OSMAN AMAYA CHAVARRIA", "telefono": "95705862", "semanas": 2, "monto": 880.0, "saldo_financiado": 24792.0}, {"id": 21, "nombre": "JOSE BALDEMAR TURCIOS GALEANO", "telefono": "98733811", "semanas": 2, "monto": 410.0, "saldo_financiado": 2162.0}, {"id": 22, "nombre": "JORGE ALEXIS CASTILLO BELTRAN", "telefono": "92402334", "semanas": 2, "monto": 924.0, "saldo_financiado": 3678.0}, {"id": 23, "nombre": "ODALIS GIOMAR AYALA LARA", "telefono": "31822757", "semanas": 2, "monto": 235.0, "saldo_financiado": 14080.0}, {"id": 24, "nombre": "OLGA FLORINDA RIVAS DIAZ", "telefono": "92980019", "semanas": 2, "monto": 535.0, "saldo_financiado": 6247.0}, {"id": 25, "nombre": "JORGE LUIS REYES CASTRO", "telefono": "31853689", "semanas": 2, "monto": 948.0, "saldo_financiado": 33303.0}, {"id": 26, "nombre": "BLANCA ONEYDA EUCEDA CHAVARRIA", "telefono": "93139580", "semanas": 2, "monto": 263.0, "saldo_financiado": 12450.0}, {"id": 27, "nombre": "YEFERSON SABRIEL CASTRO VELASQUEZ", "telefono": "94684662", "semanas": 2, "monto": 1317.0, "saldo_financiado": 18645.0}, {"id": 28, "nombre": "BLANCA ROSA ANARIBA ARGUETA", "telefono": "98051406", "semanas": 2, "monto": 645.0, "saldo_financiado": 5273.0}, {"id": 29, "nombre": "REYNA ISABEL GARCIA YANEZ", "telefono": "96907790", "semanas": 2, "monto": 386.0, "saldo_financiado": 15911.0}, {"id": 30, "nombre": "MARVIN YOVANY MADRID CORTES", "telefono": "95229046", "semanas": 3, "monto": 765.0, "saldo_financiado": 7240.0}, {"id": 31, "nombre": "CARLA PATRICIA GONZALES LOPEZ", "telefono": "94984561", "semanas": 3, "monto": 1061.0, "saldo_financiado": 7130.0}, {"id": 32, "nombre": "DUNIA YOSELIN JIMENEZ ZUNIGA", "telefono": "94699563", "semanas": 3, "monto": 1129.0, "saldo_financiado": 7480.0}, {"id": 33, "nombre": "HECTOR ADALID ALVARADO CASTRO", "telefono": "94504058", "semanas": 3, "monto": 822.0, "saldo_financiado": 16714.0}, {"id": 34, "nombre": "KENIA EDILCE ORTIZ PEREZ", "telefono": "98386142", "semanas": 3, "monto": 478.0, "saldo_financiado": 3366.0}, {"id": 35, "nombre": "BRYAN DANIEL RIOS FUNEZ", "telefono": "96315448", "semanas": 3, "monto": 1268.0, "saldo_financiado": 19396.0}, {"id": 36, "nombre": "WILMER JOSUE CASTELLANOS DOMINGUEZ", "telefono": "97647004", "semanas": 3, "monto": 1284.0, "saldo_financiado": 7802.0}, {"id": 37, "nombre": "JUAN CARLOS REYES DIAZ", "telefono": "88335478", "semanas": 3, "monto": 729.0, "saldo_financiado": 24780.0}, {"id": 38, "nombre": "LINDA ESMERALDA ESPINOZA BANEGAS", "telefono": "98582640", "semanas": 3, "monto": 1866.0, "saldo_financiado": 17559.0}, {"id": 39, "nombre": "DENNSYL ISAI MALDONADO MORALES", "telefono": "95842758", "semanas": 3, "monto": 709.0, "saldo_financiado": 10231.0}, {"id": 40, "nombre": "EVELYN YOSELYN RAMOS MADRID", "telefono": "92192864", "semanas": 3, "monto": 926.0, "saldo_financiado": 3900.0}, {"id": 41, "nombre": "EDGARDO ANTONIO GRANADOS PINEDA", "telefono": "93382853", "semanas": 3, "monto": 1389.0, "saldo_financiado": 10836.0}, {"id": 42, "nombre": "FATIMA GUISSELLE ALFARO ZALDIVAR", "telefono": "93507157", "semanas": 4, "monto": 2545.0, "saldo_financiado": 26690.0}, {"id": 43, "nombre": "ANA ROSA JIMENEZ RODRIGUEZ", "telefono": "98893867", "semanas": 4, "monto": 1689.0, "saldo_financiado": 15771.0}, {"id": 44, "nombre": "OSEAS GADIEL DUARTE SAUCEDA", "telefono": "92789192", "semanas": 4, "monto": 1907.0, "saldo_financiado": 50070.0}, {"id": 45, "nombre": "LUIS YOVANY SANCHEZ", "telefono": "31888820", "semanas": 4, "monto": 1237.0, "saldo_financiado": 12809.0}, {"id": 46, "nombre": "ARYERY PAOLA GOMEZ LOPEZ", "telefono": "95365546", "semanas": 5, "monto": 704.0, "saldo_financiado": 2028.0}, {"id": 47, "nombre": "DIXON GILBERTO BATIZ REYES", "telefono": "98665619", "semanas": 5, "monto": 2268.0, "saldo_financiado": 58968.0}, {"id": 48, "nombre": "DULCE MARIA MORALES DELCID", "telefono": "95339740", "semanas": 5, "monto": 1278.0, "saldo_financiado": 10836.0}, {"id": 49, "nombre": "NORMAN LENIN CERROS BONILLA", "telefono": "97338074", "semanas": 5, "monto": 2454.0, "saldo_financiado": 25246.0}, {"id": 50, "nombre": "BELQUIS MARINA BARDALES DE LA O", "telefono": "96771889", "semanas": 5, "monto": 1961.0, "saldo_financiado": 27177.0}, {"id": 51, "nombre": "KARLA PATRICIA PAZ BANEGAS", "telefono": "97206774", "semanas": 5, "monto": 3620.0, "saldo_financiado": 50146.0}, {"id": 52, "nombre": "BAYRON JOSE HERNANDEZ SANCHEZ", "telefono": "94055834", "semanas": 6, "monto": 2488.0, "saldo_financiado": 4608.0}, {"id": 53, "nombre": "KENIA ELIZABETH FERNANDEZ REDONDO", "telefono": "99975464", "semanas": 6, "monto": 3121.0, "saldo_financiado": 20269.0}, {"id": 54, "nombre": "NALLELY ABIGAIL RECARTE LARA", "telefono": "96314530", "semanas": 6, "monto": 2291.0, "saldo_financiado": 14242.0}, {"id": 55, "nombre": "JOCYETH DAYANNE BONILLA NOLASCO", "telefono": "93119395", "semanas": 6, "monto": 1515.0, "saldo_financiado": 23511.0}, {"id": 56, "nombre": "MARIA DE LOS SANTO VELASQUEZ FLORES", "telefono": "96985569", "semanas": 7, "monto": 4406.0, "saldo_financiado": 35258.0}, {"id": 57, "nombre": "DAMARIS ONDINA RAMIREZ RAPALO", "telefono": "95751811", "semanas": 7, "monto": 2247.0, "saldo_financiado": 10570.0}, {"id": 58, "nombre": "JACOBO ACOSTA MARTINEZ", "telefono": "89747293", "semanas": 7, "monto": 2703.0, "saldo_financiado": 20331.0}, {"id": 59, "nombre": "KARLA YOHANA MOLINA HERNANDEZ", "telefono": "96462067", "semanas": 2, "monto": 118.0, "saldo_financiado": 66.203}, {"id": 60, "nombre": "CESAR LEONEL BUEZO BONILLA", "telefono": "92998090", "semanas": 2, "monto": 493.0, "saldo_financiado": 64.09}, {"id": 61, "nombre": "RUDY YOSSELY IRIAS GONZALEZ", "telefono": "88387777", "semanas": 2, "monto": 558.0, "saldo_financiado": 60.772}, {"id": 62, "nombre": "MARIA FLORICELDA MEMBREÑO DIAZ", "telefono": "88238357", "semanas": 2, "monto": 711.0, "saldo_financiado": 43.457}, {"id": 63, "nombre": "LUIS MANUEL ALVAREZ CRUZ", "telefono": "98477055", "semanas": 2, "monto": 468.0, "saldo_financiado": 33.243}, {"id": 64, "nombre": "MARIA NOLVIA LICONA HERNANDEZ", "telefono": "97521953", "semanas": 2, "monto": 225.0, "saldo_financiado": 29.025}, {"id": 65, "nombre": "LILIAN ARACELY OSEGUERA ZELAYA", "telefono": "94738494", "semanas": 2, "monto": 276.0, "saldo_financiado": 27.618}, {"id": 66, "nombre": "CRISTIAN ALEJANDRO GARCIA BAUTISTA", "telefono": "95901487", "semanas": 2, "monto": 288.0, "saldo_financiado": 27.165}, {"id": 67, "nombre": "MARIA ARGENTINA PEREZ FLORES", "telefono": "99284373", "semanas": 2, "monto": 1.0, "saldo_financiado": 25.285}, {"id": 68, "nombre": "KATERINE MICHEL ULLOA MARTINEZ", "telefono": "92777286", "semanas": 2, "monto": 606.0, "saldo_financiado": 18.816}, {"id": 69, "nombre": "MILTON NOE RAMIREZ FLORES", "telefono": "97456461", "semanas": 2, "monto": 116.0, "saldo_financiado": 9.818}];
 
-    const PLANTILLAS_VARIANTES = {
-      promesa: [
-        (d) => `🏦 *${d.entidad}*\nHola *${d.nombre}*, confirmemos hoy el acuerdo para mantener su cuenta al día.\n\n• *Pago requerido hasta hoy:* ${d.reqHoy}\n• *Saldo total/financiado:* ${d.saldoFin}\n\nEnvíe su comprobante legible por este chat para registrar su pago — *${d.entidad}*.`,
-        (d) => `🏦 *${d.entidad}*\nSaludos *${d.nombre}*, registremos hoy su abono pendiente de *${d.reqHoy}* (saldo financiado: *${d.saldoFin}*).\n\nAl realizar el pago, comparta el comprobante por este medio para actualizar su cuenta — *${d.entidad}*.`,
-        (d) => `🏦 *${d.entidad}*\nHola *${d.nombre}*, le escribimos para formalizar el pago de hoy por *${d.reqHoy}* y conservar su buen historial.\n\n• *Saldo total/financiado:* ${d.saldoFin}\n\nQuedamos atentos a su comprobante — *${d.entidad}*.`
-      ],
-      seguimiento: [
-        (d) => `🏦 *${d.entidad}*\nHola *${d.nombre}*, damos seguimiento a su crédito pendiente de regularización.\n\n• *Pago requerido hasta hoy:* ${d.reqHoy}\n• *Saldo total/financiado:* ${d.saldoFin}\n\nConfirme hoy su abono o fecha exacta de pago — *${d.entidad}*.`,
-        (d) => `🏦 *${d.entidad}*\nBuen día *${d.nombre}*, pasamos a dar seguimiento a su cuota vencida de *${d.reqHoy}* (saldo financiado: *${d.saldoFin}*).\n\nPor favor indíquenos a qué hora realizará el abono — *${d.entidad}*.`
-      ],
-      abono_realizado: [
-        (d) => `🏦 *${d.entidad}*\nHola *${d.nombre}*, gracias por su abono recibido.\n\n• *Pago requerido hasta hoy:* ${d.reqHoy}\n• *Saldo total/financiado:* ${d.saldoFin}\n\nPor favor comparta su comprobante legible por este chat para confirmar la aplicación de su pago — *${d.entidad}*.`,
-        (d) => `🏦 *${d.entidad}*\nAgradecemos su pago por *${d.reqHoy}*, *${d.nombre}*. Saldo financiado actual: *${d.saldoFin}*.\n\nEnvíe la foto del recibo para dejarlo documentado — *${d.entidad}*.`
-      ],
-      cubeta_1_2: [
-        (d) => `🏦 *${d.entidad}*\nHola *${d.nombre}*, su cuenta inicia con atraso leve. Le invitamos a regularizarla hoy para evitar cargos adicionales o escalamiento.\n\n• *Pago requerido hasta hoy:* ${d.reqHoy}\n• *Saldo total/financiado:* ${d.saldoFin}\n\nEnvíe su comprobante por este medio al realizar su pago — *${d.entidad}*.`,
-        (d) => `🏦 *${d.entidad}*\nSaludos *${d.nombre}*, aún está a tiempo de ponerse al día con su pago de *${d.reqHoy}* (saldo financiado: *${d.saldoFin}*).\n\nCompártanos su comprobante hoy mismo — *${d.entidad}*.`
-      ],
-      cubeta_3_4: [
-        (d) => `🏦 *${d.entidad}*\nHola *${d.nombre}*, damos seguimiento preventivo a su cuenta pendiente de regularización.\n\n• *Pago requerido hasta hoy:* ${d.reqHoy}\n• *Saldo total/financiado:* ${d.saldoFin}\n\nEs importante coordinar su abono hoy para evitar que el expediente pase a una etapa de remisión — *${d.entidad}*.`,
-        (d) => `🏦 *${d.entidad}*\n*${d.nombre}*, su cuenta requiere atención preventiva hoy por *${d.reqHoy}* (saldo financiado: *${d.saldoFin}*).\n\nConfirme su pago para evitar escalamiento — *${d.entidad}*.`
-      ],
-      cubeta_5_6_fuerte: [
-        (d) => `🏦 *${d.entidad}*\n*PREAVISO FORMAL DE REMISIÓN — ${d.nombre}*\n\nSu cuenta se encuentra en el intervalo previo a *remisión formal de expediente* para evaluación de acciones de recuperación previstas en su contrato.\n\n• *Referencia interna (no legal):* ${d.refInterna}\n• *Pago requerido hasta hoy:* ${d.reqHoy}\n• *Saldo total/financiado:* ${d.saldoFin}\n\nRealice su abono hoy mismo antes del cierre de jornada y envíe el comprobante para detener la remisión.`,
-        (d) => `🏦 *${d.entidad}*\n*AVISO PREVIO A REMISIÓN — ${d.nombre}*\n\nRegistramos *${d.reqHoy}* requeridos a la fecha (saldo financiado: *${d.saldoFin}*, ref. *${d.refInterna}*).\n\nEnvíe su comprobante legible hoy para evitar el traslado del expediente — *${d.entidad}*.`
-      ],
-      cubeta_7_8_fuerte: [
-        (d) => `🏦 *${d.entidad}*\n*NOTIFICACIÓN URGENTE DE CIERRE DE EXPEDIENTE — ${d.nombre}*\n\nSu crédito ha sido escalado para *revisión de acciones de recuperación* previstas en su contrato.\n\n• *Referencia interna (no legal):* ${d.refInterna}\n• *Pago requerido hasta hoy:* ${d.reqHoy}\n• *Saldo total/financiado:* ${d.saldoFin}\n\nEnvíe su comprobante legible por este chat para documentar su pago.`,
-        (d) => `🏦 *${d.entidad}*\n*CIERRE DE GESTIÓN PENDIENTE — ${d.nombre}*\n\nMonto requerido hoy: *${d.reqHoy}* · Saldo financiado: *${d.saldoFin}* · Ref: *${d.refInterna}*.\n\nRegularice hoy mismo y comparta el comprobante — *${d.entidad}*.`
-      ],
-      embargo_domiciliario_7sem: [
-        (d) => `🏦 *${d.entidad}*\n*AVISO CRÍTICO DE EMBARGO DOMICILIARIO — ${d.nombre}*\n\nPor incumplimiento prolongado en su cuenta, se notifica diligencia de *embargo domiciliario* sobre artículos y bienes muebles ubicados en su domicilio.\n\n• *Referencia interna (no legal):* ${d.refInterna}\n• *Pago requerido hasta hoy:* ${d.reqHoy}\n• *Saldo total/financiado:* ${d.saldoFin}\n\nEvite la programación de visita realizando su pago hoy mismo — *${d.entidad}*.`,
-        (d) => `🏦 *${d.entidad}*\n*DILIGENCIA DE RECUPERACIÓN DOMICILIARIA — ${d.nombre}*\n\nSaldo requerido hoy: *${d.reqHoy}* (total financiado: *${d.saldoFin}*, ref. *${d.refInterna}*).\n\nComuníquese hoy o envíe su comprobante para frenar el proceso — *${d.entidad}*.`
-      ],
-      cobro_atrasado: [
-        (d) => `🏦 *${d.entidad}*\n*AVISO DE COBRO ATRASADO — ${d.nombre}*\n\nSu cuenta mantiene saldo pendiente de regularización.\n\n• *Referencia interna (no legal):* ${d.refInterna}\n• *Pago requerido hasta hoy:* ${d.reqHoy}\n• *Saldo total/financiado:* ${d.saldoFin}\n\nComuníquese hoy mismo o envíe su comprobante de pago — *${d.entidad}*.`,
-        (d) => `🏦 *${d.entidad}*\nHola *${d.nombre}*, su crédito presenta atraso acumulado de *${d.reqHoy}* (saldo financiado: *${d.saldoFin}*).\n\nPor favor envíe su comprobante al pagar — *${d.entidad}*.`
-      ],
-      promesa_pago: [
-        (d) => `🏦 *${d.entidad}*\nHola *${d.nombre}*, queda pendiente la confirmación de su *promesa de pago* para el día de hoy.\n\n• *Pago requerido hasta hoy:* ${d.reqHoy}\n• *Saldo total/financiado:* ${d.saldoFin}\n\nIndíquenos la hora aproximada de pago y envíe el comprobante — *${d.entidad}*.`,
-        (d) => `🏦 *${d.entidad}*\nSaludos *${d.nombre}*, recordamos su compromiso de pago hoy por *${d.reqHoy}* (saldo financiado: *${d.saldoFin}*).\n\nQuedamos en espera de su comprobante — *${d.entidad}*.`
-      ]
+    const FRAGMENTOS_HUMANOS = {
+      saludos: {
+        suave: [
+          (n) => `Hola ${n}, ¿cómo estás?`,
+          (n) => `Qué tal ${n}, buen día.`,
+          (n) => `Hola ${n}, ¿todo bien por ahí?`,
+          (n) => `Buenas ${n}, ¿cómo andas?`
+        ],
+        directo: [
+          (n) => `${n},`,
+          (n) => `Hola ${n}.`,
+          (n) => `Oye ${n},`,
+          (n) => `Saludos ${n}.`
+        ],
+        formal: [
+          (n) => `Estimado/a ${n},`,
+          (n) => `Buen día, ${n}.`,
+          (n) => `Le saludamos de *Banco Azteca de Honduras*, ${n}.`
+        ]
+      },
+      cuerpos: {
+        promesa: [
+          (d) => `te escribo de *Banco Azteca de Honduras* para ver si hoy logramos cubrir ${d.reqHoy}.`,
+          (d) => `pasaba de *Banco Azteca de Honduras* a confirmar el pago de hoy por ${d.reqHoy}.`,
+          (d) => `de *Banco Azteca de Honduras* quedamos pendientes con tu abono de ${d.reqHoy} para hoy.`,
+          (d) => `quería validar contigo si hoy se mueve el acuerdo de ${d.reqHoy}.`
+        ],
+        seguimiento: [
+          (d) => `solo revisando si ya se pudo aplicar el pago de ${d.reqHoy}.`,
+          (d) => `damos seguimiento rápido a tu cuenta (${d.reqHoy} pendientes).`,
+          (d) => `¿cómo vas con los ${d.reqHoy} que quedaron pendientes?`,
+          (d) => `me avisas si hoy entra el abono de ${d.reqHoy} o si cambia la hora.`
+        ],
+        abono_realizado: [
+          (d) => `gracias por el movimiento vinculado a ${d.reqHoy}.`,
+          (d) => `recibimos el aviso de tu abono por ${d.reqHoy}; gracias por responder.`,
+          (d) => `qué bueno leerte; anotamos el seguimiento de tu pago de ${d.reqHoy}.`
+        ],
+        cubeta_1_2: [
+          (d) => `se te corrió un poco la fecha y ahorita son ${d.reqHoy}; si lo sacas hoy te evitas recargos.`,
+          (d) => `tu cuenta lleva un atraso pequeño de ${d.reqHoy}. Con eso la vuelves a acomodar.`,
+          (d) => `un recordatorio tranquilo: con ${d.reqHoy} normalizas el inicio de atraso.`
+        ],
+        cubeta_3_4: [
+          (d) => `ya llevamos días de seguimiento y van ${d.reqHoy}; conviene moverlo hoy para que no suba.`,
+          (d) => `te contacto porque el atraso va en ${d.reqHoy} y urge darle salida antes de escalar.`,
+          (d) => `necesitamos coordinar hoy ${d.reqHoy} para mantener el expediente en control.`
+        ],
+        cubeta_5_6_fuerte: [
+          (d) => `tu cuenta está por pasar a remisión de expediente (${d.reqHoy} requeridos; ref. ${d.refInterna}).`,
+          (d) => `por el tiempo de atraso (${d.reqHoy}), el caso está en revisión previa a remisión.`,
+          (d) => `antes de trasladar el expediente, el monto solicitado es ${d.reqHoy} (ref. ${d.refInterna}).`
+        ],
+        cubeta_7_8_fuerte: [
+          (d) => `el crédito está en cierre de gestión con ${d.reqHoy} pendientes.`,
+          (d) => `tu cuenta entró a revisión de recuperación por ${d.reqHoy} (ref. ${d.refInterna}).`,
+          (d) => `último aviso de esta etapa: faltan ${d.reqHoy} para documentar el cierre.`
+        ],
+        embargo_domiciliario_7sem: [
+          (d) => `por el atraso prolongado (${d.reqHoy}), se está preparando diligencia de embargo domiciliario sobre bienes del domicilio.`,
+          (d) => `el caso avanza a gestión domiciliaria por ${d.reqHoy} (ref. ${d.refInterna}); si pagas hoy se frena la programación.`,
+          (d) => `con ${d.reqHoy} pendientes se notifica revisión para embargo domiciliario en el domicilio registrado.`
+        ],
+        cobro_atrasado: [
+          (d) => `tu cuenta sigue con atraso de ${d.reqHoy}.`,
+          (d) => `tenemos pendiente ${d.reqHoy} en cobro atrasado en tu crédito.`,
+          (d) => `aún figura pendiente el cobro atrasado de ${d.reqHoy}.`
+        ],
+        promesa_pago: [
+          (d) => `¿a qué hora calculas hacer el pago prometido de ${d.reqHoy}?`,
+          (d) => `confirmemos tu compromiso de hoy por ${d.reqHoy}.`,
+          (d) => `paso a verificar si se cumple hoy la promesa de ${d.reqHoy}.`
+        ]
+      },
+      cierres: {
+        suave: [
+          () => `Cuando lo hagas me mandas foto del recibo por aquí.`,
+          () => `Si ya pagaste, pásame el comprobante para marcarlo.`,
+          () => `Quedo atento a lo que me digas.`,
+          () => `Avísame por aquí cuando quede listo.`
+        ],
+        firma: [
+          () => `— *Banco Azteca de Honduras*`,
+          () => `Saludos, *Banco Azteca de Honduras*.`,
+          () => `Atento a tu comprobante — *Banco Azteca de Honduras*.`
+        ],
+        firme: [
+          () => `Envía el comprobante hoy mismo para respaldar el pago.`,
+          () => `Comunícate hoy para evitar que avance el trámite.`,
+          () => `Manda foto legible del recibo en cuanto aplique.`
+        ]
+      }
     };
 
     let clientesDia = [];
-    let chatEstadoDia = { hilos: {}, ultimaVariante: {} };
+    let chatEstadoDia = { hilos: {}, ultimaVariante: {}, recientesGlobal: {} };
     let chatClienteIdActivo = null;
     let plantillaSinRegActual = 'atraso';
     let sinRegVarianteIdx = 0;
@@ -521,10 +571,10 @@
       try {
         const raw = JSON.parse(localStorage.getItem(claveChatDia(fecha)) || 'null');
         chatEstadoDia = raw && typeof raw === 'object'
-          ? { hilos: raw.hilos || {}, ultimaVariante: raw.ultimaVariante || {} }
-          : { hilos: {}, ultimaVariante: {} };
+          ? { hilos: raw.hilos || {}, ultimaVariante: raw.ultimaVariante || {}, recientesGlobal: raw.recientesGlobal || {} }
+          : { hilos: {}, ultimaVariante: {}, recientesGlobal: {} };
       } catch {
-        chatEstadoDia = { hilos: {}, ultimaVariante: {} };
+        chatEstadoDia = { hilos: {}, ultimaVariante: {}, recientesGlobal: {} };
       }
     }
 
@@ -538,7 +588,7 @@
       const key = String(clienteId);
       chatEstadoDia.hilos[key] = chatEstadoDia.hilos[key] || [];
       chatEstadoDia.hilos[key].push({
-        dir: direccion, // 'out' | 'in'
+        dir: direccion,
         texto,
         meta,
         hora: new Date().toLocaleTimeString('es-HN', { hour: '2-digit', minute: '2-digit' })
@@ -554,36 +604,70 @@
       return `REF-${fecha}-S${sem}-C${id}-${rnd}`;
     }
 
-    function elegirVarianteBienFormada(tipo, claveMemoria, forzarRotacion = true, indiceFijo = null) {
-      const pool = PLANTILLAS_VARIANTES[tipo] || PLANTILLAS_VARIANTES.promesa;
-      if (typeof indiceFijo === 'number') {
-        return { fn: pool[indiceFijo % pool.length], idx: indiceFijo % pool.length };
+    function formatearNombreNatural(nombreCompleto) {
+      const partes = String(nombreCompleto || '').trim().toLowerCase().split(/\s+/).filter(Boolean);
+      if (!partes.length) return 'cliente';
+      const cap = (s) => s.charAt(0).toUpperCase() + s.slice(1);
+      if (partes.length === 1) return cap(partes[0]);
+      const apellidoIdx = partes.length >= 4 ? 2 : 1;
+      return `${cap(partes[0])} ${cap(partes[apellidoIdx])}`;
+    }
+
+    function elegirSinRepetirReciente(lista, claveReciente, historialReciente, forzarRotacion = true, idxFijo = null) {
+      if (!lista.length) return { item: '', idx: 0 };
+      if (typeof idxFijo === 'number') {
+        const idx = ((idxFijo % lista.length) + lista.length) % lista.length;
+        return { item: lista[idx], idx };
       }
-      const prev = chatEstadoDia.ultimaVariante[claveMemoria];
-      let idx = 0;
-      if (pool.length === 1) {
-        idx = 0;
-      } else if (forzarRotacion) {
-        const candidatos = pool.map((_, i) => i).filter(i => i !== prev);
-        idx = candidatos[Math.floor(Math.random() * candidatos.length)];
-      } else {
-        idx = typeof prev === 'number' ? prev : 0;
-      }
-      chatEstadoDia.ultimaVariante[claveMemoria] = idx;
-      guardarChatDia();
-      return { fn: pool[idx], idx };
+      const recientes = historialReciente[claveReciente] || [];
+      let candidatos = lista.map((item, idx) => ({ item, idx })).filter(x => !recientes.includes(x.idx));
+      if (!candidatos.length) candidatos = lista.map((item, idx) => ({ item, idx }));
+      const elegido = forzarRotacion
+        ? candidatos[Math.floor(Math.random() * candidatos.length)]
+        : candidatos[0];
+      const maxMem = Math.max(1, Math.min(lista.length - 1, 2));
+      historialReciente[claveReciente] = [elegido.idx, ...recientes.filter(i => i !== elegido.idx)].slice(0, maxMem);
+      return elegido;
     }
 
     function construirPlantilla(c, tipo, opciones = {}) {
-      const entidad = 'Banco Azteca de Honduras';
-      const nombre = (c.nombre || 'cliente').trim();
-      const reqHoy = formatoLempiras(c.monto);
-      const saldoFin = formatoLempiras(c.saldo_financiado);
-      const fechaDia = document.getElementById('fechaDia')?.value || '';
-      const refInterna = generarReferenciaInterna(c, fechaDia);
-      const memKey = `${c.id || 'sinreg'}_${tipo}`;
-      const { fn } = elegirVarianteBienFormada(tipo, memKey, opciones.rotar !== false, opciones.idx ?? null);
-      return fn({ entidad, nombre, reqHoy, saldoFin, refInterna });
+      const d = {
+        entidad: 'Banco Azteca de Honduras',
+        nombre: formatearNombreNatural(c.nombre),
+        reqHoy: formatoLempiras(c.monto),
+        saldoFin: formatoLempiras(c.saldo_financiado),
+        refInterna: generarReferenciaInterna(c, document.getElementById('fechaDia')?.value || '')
+      };
+
+      const esFuerte = ['cubeta_5_6_fuerte', 'cubeta_7_8_fuerte', 'embargo_domiciliario_7sem'].includes(tipo);
+      const tonoSaludo = esFuerte ? 'directo' : (Math.random() < 0.72 ? 'suave' : 'formal');
+      const tonoCierre = esFuerte ? 'firme' : (Math.random() < 0.55 ? 'suave' : 'firma');
+
+      chatEstadoDia.recientesGlobal = chatEstadoDia.recientesGlobal || {};
+      const rotar = opciones.rotar !== false;
+      const baseIdx = typeof opciones.idx === 'number' ? opciones.idx : null;
+
+      const sal = elegirSinRepetirReciente(FRAGMENTOS_HUMANOS.saludos[tonoSaludo], `sal_${tonoSaludo}`, chatEstadoDia.recientesGlobal, rotar, baseIdx);
+      const cuerpos = FRAGMENTOS_HUMANOS.cuerpos[tipo] || FRAGMENTOS_HUMANOS.cuerpos.promesa;
+      const cue = elegirSinRepetirReciente(cuerpos, `cue_${tipo}`, chatEstadoDia.recientesGlobal, rotar, baseIdx === null ? null : baseIdx + 1);
+      const cie = elegirSinRepetirReciente(FRAGMENTOS_HUMANOS.cierres[tonoCierre], `cie_${tonoCierre}`, chatEstadoDia.recientesGlobal, rotar, baseIdx === null ? null : baseIdx + 2);
+
+      let cuerpoTxt = cue.item(d);
+      if (sal.item.includes('Banco Azteca')) {
+        cuerpoTxt = cuerpoTxt.replace(/de \*Banco Azteca de Honduras\* |de \*Banco Azteca de Honduras\*, /i, '');
+      }
+
+      const incluirBancoAlFinal = !sal.item.includes('Banco Azteca') && !cuerpoTxt.includes('Banco Azteca') && !cie.item().includes('Banco Azteca');
+      const separador = esFuerte ? '\n\n' : ' ';
+      let mensaje = `${sal.item(d)}${separador}${cuerpoTxt}${separador}${cie.item()}`;
+      if (incluirBancoAlFinal) mensaje += ` (${d.entidad})`;
+
+      if (!esFuerte && Math.random() < 0.25 && parseNumero(c.saldo_financiado) > 0) {
+        mensaje += `\nSaldo total financiado: ${d.saldoFin}.`;
+      }
+
+      guardarChatDia();
+      return mensaje.replace(/\s{2,}/g, ' ').trim();
     }
 
     function cambiarPestana(pestana) {
@@ -591,11 +675,7 @@
       document.getElementById('vistaChat').classList.toggle('hidden', pestana !== 'chat');
       document.getElementById('vistaSinRegistrar').classList.toggle('hidden', pestana !== 'sin_registrar');
 
-      const mapa = {
-        clientes: 'tabClientes',
-        chat: 'tabChat',
-        sin_registrar: 'tabSinRegistrar'
-      };
+      const mapa = { clientes: 'tabClientes', chat: 'tabChat', sin_registrar: 'tabSinRegistrar' };
       Object.entries(mapa).forEach(([k, id]) => {
         const el = document.getElementById(id);
         el.className = k === pestana
@@ -679,7 +759,14 @@
 
       document.getElementById('chatMontoManual').value = Number(c.monto || 0);
       renderHistorialChatCliente(c.id);
-      generarVarianteChat(true);
+
+      const hilo = chatEstadoDia.hilos[String(c.id)] || [];
+      const catSel = document.getElementById('chatCategoriaTpl');
+      if (catSel.value === 'auto' && hilo.some(m => m.dir === 'out')) {
+        generarVarianteChatConTipo('seguimiento', true);
+      } else {
+        generarVarianteChat(true);
+      }
       renderColaChat();
     }
 
@@ -701,14 +788,20 @@
       box.scrollTop = box.scrollHeight;
     }
 
+    function generarVarianteChatConTipo(tipo, rotar = true) {
+      const c = clientesDia.find(x => x.id === chatClienteIdActivo);
+      if (!c) return;
+      const montoRaw = document.getElementById('chatMontoManual').value;
+      const monto = montoRaw === '' ? c.monto : parseNumero(montoRaw);
+      document.getElementById('chatBorrador').value = construirPlantilla({ ...c, monto }, tipo, { rotar });
+    }
+
     function generarVarianteChat(rotar = true) {
       const c = clientesDia.find(x => x.id === chatClienteIdActivo);
       if (!c) return;
       const catSel = document.getElementById('chatCategoriaTpl').value;
       const tipo = catSel === 'auto' ? categoriaAutoPorSemana(c.semanas) : catSel;
-      const montoRaw = document.getElementById('chatMontoManual').value;
-      const monto = montoRaw === '' ? c.monto : parseNumero(montoRaw);
-      document.getElementById('chatBorrador').value = construirPlantilla({ ...c, monto }, tipo, { rotar });
+      generarVarianteChatConTipo(tipo, rotar);
     }
 
     function registrarRespuestaClienteChat() {
@@ -732,10 +825,7 @@
       if (!c) return;
       const tel = normalizarTelefonoHN(document.getElementById('chatNumeroSelect').value || c.telefono);
       const texto = document.getElementById('chatBorrador').value || '';
-      if (tel.length < 8) {
-        alert('Este cliente no tiene un número válido de 8 dígitos.');
-        return;
-      }
+      if (tel.length < 8) { alert('Este cliente no tiene un número válido de 8 dígitos.'); return; }
       registrarEventoChat(c.id, 'out', texto, `+504 ${tel}`);
       renderHistorialChatCliente(c.id);
       renderColaChat();
@@ -754,10 +844,7 @@
       const idx = clientesDia.findIndex(c => c.id === chatClienteIdActivo);
       for (let offset = 1; offset <= clientesDia.length; offset++) {
         const cand = clientesDia[(idx + offset) % clientesDia.length];
-        if (cand.estatus !== 'pago') {
-          seleccionarClienteChat(cand.id);
-          return;
-        }
+        if (cand.estatus !== 'pago') { seleccionarClienteChat(cand.id); return; }
       }
     }
 
@@ -776,33 +863,21 @@
         const contactos = await navigator.contacts.select(['tel'], { multiple: false });
         if (contactos && contactos.length > 0) {
           const tel = (contactos[0].tel && contactos[0].tel[0]) ? normalizarTelefonoHN(contactos[0].tel[0]) : '';
-          if (tel) {
-            document.getElementById('sinRegTelefono').value = tel;
-            actualizarMensajeSinRegistrar();
-          }
+          if (tel) { document.getElementById('sinRegTelefono').value = tel; actualizarMensajeSinRegistrar(); }
         }
       } catch (err) { console.log('Selección de contacto cancelada', err); }
     }
 
     function construirMensajeSinRegistrar(nombre, montoRaw, tipo, rotar = false, idxFijo = null) {
-      const entidad = 'Banco Azteca de Honduras';
-      const saludo = nombre ? `Hola *${nombre}*` : 'Hola';
+      const saludo = nombre ? `Hola ${formatearNombreNatural(nombre)}` : 'Hola';
       const montoNum = parseNumero(montoRaw);
-      const montoTxt = montoNum > 0 ? formatoLempiras(montoNum) : 'el monto pendiente';
       const mapTipo = {
-        compromiso: 'promesa_pago',
-        seguimiento: 'seguimiento',
-        embargo: 'embargo_domiciliario_7sem',
-        cancelacion: 'cobro_atrasado',
-        abono: 'abono_realizado',
-        recordatorio: 'cubeta_1_2',
-        vencimiento: 'promesa',
-        preaviso: 'cubeta_5_6_fuerte',
-        convenio: 'promesa',
-        atraso: 'cubeta_3_4'
+        compromiso: 'promesa_pago', seguimiento: 'seguimiento', embargo: 'embargo_domiciliario_7sem',
+        cancelacion: 'cobro_atrasado', abono: 'abono_realizado', recordatorio: 'cubeta_1_2',
+        vencimiento: 'promesa', preaviso: 'cubeta_5_6_fuerte', convenio: 'promesa', atraso: 'cubeta_3_4'
       };
       const base = construirPlantilla({ id: 'sinreg', nombre: nombre || 'cliente', monto: montoNum, saldo_financiado: montoNum, semanas: 2 }, mapTipo[tipo] || 'cubeta_3_4', { rotar, idx: idxFijo });
-      return base.replace(/Hola \*[^*]+\*/, saludo);
+      return base.replace(/^(Hola|Qué tal|Buenas|Saludos|Estimado\/a|Buen día,|Le saludamos de \*Banco Azteca de Honduras\*,|Oye)[^,.]*[,.]?/i, saludo + ',');
     }
 
     function estilosBotonesSinRegistrar(tipo) {
@@ -875,11 +950,7 @@
 
     function copiarMensajeSinRegistrar() {
       const txt = document.getElementById('sinRegMensaje').value || '';
-      const mostrar = () => {
-        const el = document.getElementById('sinRegCopiado');
-        el.classList.remove('hidden');
-        setTimeout(() => el.classList.add('hidden'), 1800);
-      };
+      const mostrar = () => { const el = document.getElementById('sinRegCopiado'); el.classList.remove('hidden'); setTimeout(() => el.classList.add('hidden'), 1800); };
       if (navigator.clipboard?.writeText) navigator.clipboard.writeText(txt).then(mostrar).catch(mostrar);
       else { const area = document.getElementById('sinRegMensaje'); area.select(); document.execCommand('copy'); mostrar(); }
     }
@@ -912,10 +983,7 @@
       actualizarMensajeSinRegistrar();
     }
 
-    function limpiarHistorialSinRegistrar() {
-      localStorage.removeItem(SIN_REG_STORAGE_KEY);
-      renderHistorialSinRegistrar();
-    }
+    function limpiarHistorialSinRegistrar() { localStorage.removeItem(SIN_REG_STORAGE_KEY); renderHistorialSinRegistrar(); }
 
     function renderHistorialSinRegistrar() {
       const cont = document.getElementById('listaHistorialSinRegistrar');
@@ -930,8 +998,7 @@
             <span class="text-slate-500 ml-2">${item.hora}</span>
           </div>
           <button type="button" onclick="cargarDesdeHistorialSinRegistrar('${item.nombre.replace(/'/g, '')}', '${item.telefono}', ${Number(item.monto || 0)}, '${item.tipo || 'atraso'}')" class="px-2.5 py-1 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 text-xs">Usar</button>
-        </div>
-      `).join('');
+        </div>`).join('');
     }
 
     function formatoLempiras(n) { return 'L ' + Number(n || 0).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 }); }
@@ -957,10 +1024,7 @@
       if (raw) {
         try { const parsed = JSON.parse(raw); clientesDia = Array.isArray(parsed) ? parsed.map(normalizarCliente) : clonarBase(); }
         catch { clientesDia = clonarBase(); }
-      } else {
-        clientesDia = clonarBase();
-        guardarDia();
-      }
+      } else { clientesDia = clonarBase(); guardarDia(); }
       cargarChatDia(fecha);
       poblarFiltroSemanas();
       renderizar();
@@ -1013,8 +1077,7 @@
       if (!c) return;
       if (c.estatus === 'pago') { c.estatus = 'pendiente'; c.fecha_pago = null; }
       else { c.estatus = 'pago'; c.fecha_pago = new Date().toISOString(); }
-      guardarDia();
-      renderizar();
+      guardarDia(); renderizar();
     }
 
     function actualizarKPIs() {
@@ -1091,8 +1154,7 @@
             <td class="py-2.5 px-3 text-center whitespace-nowrap">
               <button onclick="marcarPago(${c.id})" class="${esPago ? 'bg-slate-800 hover:bg-slate-700 text-slate-200' : 'bg-emerald-600 hover:bg-emerald-500 text-white'} text-xs font-semibold px-3 py-1.5 rounded-lg transition">${esPago ? 'Quitar pago' : 'Marcar Pago'}</button>
             </td>
-          </tr>
-        `;
+          </tr>`;
       }).join('');
     }
 
